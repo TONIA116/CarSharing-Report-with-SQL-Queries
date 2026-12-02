@@ -39,3 +39,4 @@ Prevalent Weather in July:Clear or partly cloudy (`379` occurrences), followed b
 Wind Speed & Humidity in July:
   Wind Speed: Average `12.0225`, Max `57`, Min `0`.
   Humidity: Average `60.5`, Max `94`, Min `25`.
+  * **Project Tables Folder:** Access all four normalized tables (`carsharing_df`, `temperature`, `time`, and `weather`) in [CarSharing 2017 Project Tables on Google Drive](https://drive.google.com/drive/folders/1iY6HFqI8Gd_Hg8xHL1rQuPpxVyuoz70-?usp=sharing).
